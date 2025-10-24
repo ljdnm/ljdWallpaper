@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center">
+
+    <org.libpag.PAGView
+        android:id="@+id/pagView"
+        android:layout_width="300dp"
+        android:layout_height="300dp" />
+
+    <!-- 循环模式选择 -->
+    <RadioGroup
+        android:id="@+id/radioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <RadioButton
+            android:id="@+id/radioNoLoop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="不循环" />
+
+        <RadioButton
+            android:id="@+id/radioLoop3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="循环3次"
+            android:layout_marginLeft="10dp" />
+
+        <RadioButton
+            android:id="@+id/radioInfinite"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="无限循环"
+            android:layout_marginLeft="10dp"
+            android:checked="true" />
+
+    </RadioGroup>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp">
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="播放" />
+
+        <Button
+            android:id="@+id/btnPause"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="暂停"
+            android:layout_marginLeft="10dp" />
+
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="停止"
+            android:layout_marginLeft="10dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
